@@ -1,8 +1,18 @@
 # Slanguage
 
+[![CI](https://github.com/VuMadeIt/slanguage/actions/workflows/ci.yml/badge.svg)](https://github.com/VuMadeIt/slanguage/actions/workflows/ci.yml)
+
 **A galaxy of slang.** Travel planet to planet learning how internet slang actually works — through branching video stories where the wrong word has consequences.
 
 Think Duolingo meets Urban Dictionary meets Telltale, wrapped in a playful space theme: each planet is a dialect world (hallway slang, workplace tone, dating chat…), and you land on one to learn by _being in the room_.
+
+![The planet map, and the opening screen of the First Bell story](docs/screens.jpg)
+
+## The problem
+
+Slang is hard to learn from a word list. What matters is who says it, when, and what happens if you get it wrong. Slanguage puts you in the room and lets the wrong word cost you something.
+
+**Built with** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Zustand, Zod, the Claude API and ElevenLabs.
 
 This repo is a **demoable v1 prototype**: mobile-first web app, space-themed UI, crude cutout visuals in the spirit of South Park, one fully authored school scenario with Higgsfield + ElevenLabs generation specs, stub screens for the rest.
 
@@ -213,3 +223,7 @@ See `.env.example`. Highlights:
 - Higgsfield API paths may need a one-file tweak against their latest docs
 - Payment is stubbed — Cadet page tier toggle demos entitlements
 - Until you run `generate:assets`, mock mode draws each beat as cutout art rather than stock video
+
+## License
+
+[MIT](LICENSE)
